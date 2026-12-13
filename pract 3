@@ -1,0 +1,128 @@
+Practical: Inheritance in Java
+a. Single Inheritance
+Program: Demonstrate Single Inheritance using a Parent class and Child class.
+
+class Animal {
+void eat() {
+System.out.println(&quot;Animal is eating&quot;);
+}
+}
+
+class Dog extends Animal {
+void bark() {
+System.out.println(&quot;Dog is barking&quot;);
+}
+
+public static void main(String[] args) {
+Dog d = new Dog();
+d.eat();
+d.bark();
+}
+}
+Output:
+Animal is eating
+Dog is barking
+b. Multilevel Inheritance
+Program: Demonstrate Multilevel Inheritance using three classes.
+
+class Animal {
+void eat() {
+System.out.println(&quot;Animal is eating&quot;);
+}
+
+}
+
+class Dog extends Animal {
+void bark() {
+System.out.println(&quot;Dog is barking&quot;);
+}
+}
+
+class Puppy extends Dog {
+void weep() {
+System.out.println(&quot;Puppy is weeping&quot;);
+}
+
+public static void main(String[] args) {
+Puppy p = new Puppy();
+p.eat();
+p.bark();
+p.weep();
+}
+}
+Output:
+Animal is eating
+Dog is barking
+Puppy is weeping
+c. Hybrid Inheritance
+Program: Demonstrate Hybrid Inheritance using interfaces in Java.
+
+interface Sports {
+void play();
+}
+
+class Student {
+void study() {
+System.out.println(&quot;Student is studying&quot;);
+}
+}
+
+class Result extends Student implements Sports {
+public void play() {
+System.out.println(&quot;Student is playing sports&quot;);
+}
+
+void display() {
+System.out.println(&quot;Displaying student result&quot;);
+}
+
+public static void main(String[] args) {
+Result r = new Result();
+r.study();
+r.play();
+r.display();
+}
+}
+Output:
+Student is studying
+Student is playing sports
+Displaying student result
+d. Hierarchical Inheritance
+Program: Demonstrate Hierarchical Inheritance using one Parent class and multiple Child classes.
+
+class Animal {
+void eat() {
+
+System.out.println(&quot;Animal is eating&quot;);
+}
+}
+
+class Dog extends Animal {
+void bark() {
+System.out.println(&quot;Dog is barking&quot;);
+}
+}
+
+class Cat extends Animal {
+void meow() {
+System.out.println(&quot;Cat is meowing&quot;);
+}
+}
+
+class Main {
+public static void main(String[] args) {
+Dog d = new Dog();
+d.eat();
+d.bark();
+
+Cat c = new Cat();
+c.eat();
+c.meow();
+}
+}
+Output:
+Animal is eating
+Dog is barking
+Animal is eating
+
+Cat is meowing
