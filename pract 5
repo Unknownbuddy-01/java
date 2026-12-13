@@ -1,0 +1,66 @@
+Practical 5
+Aim
+To implement interfaces in Java and demonstrate multiple inheritance using interfaces.
+Program 1: Implementing Interfaces in Java
+interface Animal {
+void eat();
+void sleep();
+}
+
+class Dog implements Animal {
+
+public void eat() {
+System.out.println(&quot;Dog is eating.&quot;);
+}
+
+public void sleep() {
+System.out.println(&quot;Dog is sleeping.&quot;);
+}
+}
+
+public class Main {
+public static void main(String[] args) {
+
+Dog d = new Dog();
+
+d.eat();
+d.sleep();
+}
+}
+Output:
+Dog is eating.
+
+Dog is sleeping.
+Program 2: Demonstrating Multiple Inheritance Using Interfaces
+interface Printable {
+void print();
+}
+
+interface Showable {
+void show();
+}
+
+class Demo implements Printable, Showable {
+
+public void print() {
+System.out.println(&quot;Printing document.&quot;);
+}
+
+public void show() {
+System.out.println(&quot;Displaying document.&quot;);
+}
+}
+
+public class Main {
+public static void main(String[] args) {
+
+Demo obj = new Demo();
+
+obj.print();
+obj.show();
+}
+}
+Output:
+
+Printing document.
+Displaying document.
