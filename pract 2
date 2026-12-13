@@ -1,0 +1,91 @@
+Practical 2
+a. Classes and Objects
+Program: Create a Student class with data members and methods to display student details.
+
+class Student {
+int rollNo;
+String name;
+String course;
+
+void display() {
+System.out.println(&quot;Roll Number: &quot; + rollNo);
+System.out.println(&quot;Name: &quot; + name);
+System.out.println(&quot;Course: &quot; + course);
+}
+
+public static void main(String[] args) {
+Student s1 = new Student();
+
+s1.rollNo = 101;
+s1.name = &quot;Rahul&quot;;
+s1.course = &quot;BSc IT&quot;;
+
+s1.display();
+}
+}
+Output:
+Roll Number: 101
+Name: Rahul
+Course: BSc IT
+b. Constructors and this Keyword
+Program: Initialize and display employee details using a constructor and this keyword.
+
+class Employee {
+int empId;
+String name;
+double salary;
+
+Employee(int empId, String name, double salary) {
+this.empId = empId;
+this.name = name;
+this.salary = salary;
+}
+
+void display() {
+System.out.println(&quot;Employee ID: &quot; + empId);
+System.out.println(&quot;Employee Name: &quot; + name);
+System.out.println(&quot;Salary: &quot; + salary);
+}
+
+public static void main(String[] args) {
+Employee e1 = new Employee(101, &quot;Amit&quot;, 35000);
+
+e1.display();
+}
+}
+Output:
+Employee ID: 101
+Employee Name: Amit
+Salary: 35000.0
+c. Method Overloading
+Program: Demonstrate Method Overloading by creating multiple methods with the same name
+but different parameters.
+
+class Calculator {
+
+int add(int a, int b) {
+return a + b;
+}
+
+int add(int a, int b, int c) {
+return a + b + c;
+}
+
+double add(double a, double b) {
+return a + b;
+}
+
+public static void main(String[] args) {
+Calculator obj = new Calculator();
+
+System.out.println(&quot;Addition of two integers: &quot; + obj.add(10, 20));
+
+System.out.println(&quot;Addition of three integers: &quot; + obj.add(10, 20, 30));
+
+System.out.println(&quot;Addition of two decimal numbers: &quot; + obj.add(10.5, 20.5));
+}
+}
+Output:
+Addition of two integers: 30
+Addition of three integers: 60
+Addition of two decimal numbers: 31.0
