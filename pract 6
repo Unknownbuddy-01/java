@@ -1,0 +1,145 @@
+Practical 6
+1. Autoboxing
+Autoboxing is the automatic conversion of a primitive data type into its corresponding wrapper
+class object.
+Example:
+java
+public class Main {
+public static void main(String[] args) {
+int a = 10;
+Integer obj = a; // Autoboxing
+System.out.println(a);
+System.out.println(obj);
+}
+}
+Output:
+text
+10
+10
+Here:
+ int is a primitive data type.
+ Integer is a wrapper class.
+ Java automatically converts int into Integer.
+2. Unboxing
+Unboxing is the automatic conversion of a wrapper class object into its corresponding primitive
+data type.
+Example:
+java
+
+public class Main {
+public static void main(String[] args) {
+Integer obj = 20;
+int a = obj; // Unboxing
+System.out.println(obj);
+System.out.println(a);
+}
+}
+Output:
+text
+20
+20
+Here:
+ Integer is a wrapper class.
+ int is a primitive data type.
+ Java automatically converts Integer into int.
+
+b) Conversion between Primitive Types and Wrapper Classes in Java
+In Java, we can convert primitive data types into wrapper class objects and wrapper class
+objects back into primitive data types.
+There are two ways to perform these conversions:
+1. Autoboxing – Primitive type to Wrapper class.
+2. Unboxing – Wrapper class to Primitive type.
+1. Primitive to Wrapper Class (Autoboxing)
+Java automatically converts a primitive value into its corresponding wrapper class object.
+Example:
+
+java
+public class Main {
+public static void main(String[] args) {
+
+int a = 100;
+double b = 20.5;
+char c = &#39;A&#39;;
+boolean d = true;
+
+Integer obj1 = a;
+Double obj2 = b;
+Character obj3 = c;
+Boolean obj4 = d;
+
+System.out.println(obj1);
+System.out.println(obj2);
+System.out.println(obj3);
+System.out.println(obj4);
+}
+}
+Output:
+text
+100
+20.5
+A
+true
+
+Explanation: Java automatically converts primitive values into wrapper objects.
+2. Wrapper Class to Primitive (Unboxing)
+Java automatically converts a wrapper class object into its corresponding primitive data type.
+Example:
+java
+public class Main {
+public static void main(String[] args) {
+
+Integer obj1 = 100;
+Double obj2 = 20.5;
+Character obj3 = &#39;A&#39;;
+Boolean obj4 = true;
+
+int a = obj1;
+double b = obj2;
+char c = obj3;
+boolean d = obj4;
+
+System.out.println(a);
+System.out.println(b);
+System.out.println(c);
+System.out.println(d);
+}
+}
+Output:
+text
+
+100
+20.5
+A
+true
+Explanation: Java automatically converts wrapper objects into primitive values.
+3. Conversion using Methods (Manual Conversion)
+We can also convert primitive types and wrapper classes manually using wrapper class
+methods.
+A. Primitive to Wrapper using valueOf()
+java
+int a = 100;
+
+Integer obj = Integer.valueOf(a);
+
+System.out.println(obj);
+B. Wrapper to Primitive using intValue()
+Integer obj = Integer.valueOf(100);
+
+int a = obj.intValue();
+
+System.out.println(a);
+
+Other conversion methods:
+Wrapper
+class
+
+Wrapper to primitive
+method
+Integer intValue()
+Double doubleValue()
+Float floatValue()
+Long longValue()
+Short shortValue()
+Byte byteValue()
+Character charValue()
+Boolean booleanValue()
