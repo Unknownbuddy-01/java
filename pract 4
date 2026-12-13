@@ -1,0 +1,75 @@
+PracticaL 4
+Aim
+To create and use user-defined packages in Java and demonstrate access control using public,
+private, protected and default access modifiers.
+Program 1: Creating and Using a User-Defined Package
+File 1: Calculator.java
+package mypackage;
+
+public class Calculator {
+
+public void addition(int a, int b) {
+System.out.println(&quot;Addition: &quot; + (a + b));
+}
+
+public void subtraction(int a, int b) {
+System.out.println(&quot;Subtraction: &quot; + (a - b));
+}
+}
+File 2: Main.java
+import mypackage.Calculator;
+
+public class Main {
+
+public static void main(String[] args) {
+
+Calculator obj = new Calculator();
+
+obj.addition(20, 10);
+obj.subtraction(20, 10);
+}
+}
+
+Output:
+Addition: 30
+Subtraction: 10
+Program 2: Demonstrating Access Control in Java
+class Student {
+
+public int rollNo = 101;
+private String name = &quot;Nikhita&quot;;
+protected int marks = 85;
+int age = 22;
+
+public void display() {
+System.out.println(&quot;Roll Number: &quot; + rollNo);
+System.out.println(&quot;Name: &quot; + name);
+System.out.println(&quot;Marks: &quot; + marks);
+System.out.println(&quot;Age: &quot; + age);
+}
+}
+
+public class Main {
+
+public static void main(String[] args) {
+
+Student s = new Student();
+
+System.out.println(&quot;Public: &quot; + s.rollNo);
+// Private variable cannot be accessed directly.
+// System.out.println(s.name);
+
+System.out.println(&quot;Protected: &quot; + s.marks);
+System.out.println(&quot;Default: &quot; + s.age);
+
+s.display();
+}
+}
+Output:
+Public: 101
+Protected: 85
+Default: 22
+Roll Number: 101
+Name: Nikhita
+Marks: 85
+Age: 22
