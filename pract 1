@@ -1,0 +1,196 @@
+Practical: Basic Programming Constructs in Java
+a. Variables and Data Types
+Program: Write a Java program to demonstrate different types of variables and data types.
+
+class DataTypes {
+public static void main(String[] args) {
+int age = 20;
+float percentage = 85.5f;
+double salary = 25000.50;
+char grade = &#39;A&#39;;
+boolean result = true;
+String name = &quot;Rahul&quot;;
+
+System.out.println(&quot;Name: &quot; + name);
+System.out.println(&quot;Age: &quot; + age);
+System.out.println(&quot;Percentage: &quot; + percentage);
+System.out.println(&quot;Salary: &quot; + salary);
+System.out.println(&quot;Grade: &quot; + grade);
+System.out.println(&quot;Result: &quot; + result);
+}
+}
+Output:
+Name: Rahul
+Age: 20
+Percentage: 85.5
+Salary: 25000.5
+Grade: A
+Result: true
+b. Conditional Statements
+Program 1: Simple if Statement
+
+class SimpleIf {
+public static void main(String[] args) {
+int num = 10;
+
+if (num &gt; 0) {
+System.out.println(&quot;Number is Positive&quot;);
+}
+}
+}
+Output:
+Number is Positive
+Program 2: if-else Statement
+
+class IfElse {
+public static void main(String[] args) {
+int num = 15;
+
+if (num % 2 == 0) {
+System.out.println(&quot;Even Number&quot;);
+} else {
+System.out.println(&quot;Odd Number&quot;);
+}
+}
+}
+Output:
+Odd Number
+Program 3: Nested if Statement
+
+class NestedIf {
+public static void main(String[] args) {
+int age = 22;
+
+if (age &gt;= 18) {
+if (age &gt;= 21) {
+System.out.println(&quot;Eligible for the specified activity&quot;);
+}
+}
+}
+}
+Output:
+Eligible for the specified activity
+Program 4: if-else-if Ladder
+
+class IfElseIf {
+public static void main(String[] args) {
+int marks = 85;
+
+if (marks &gt;= 90) {
+System.out.println(&quot;Grade A+&quot;);
+} else if (marks &gt;= 80) {
+System.out.println(&quot;Grade A&quot;);
+} else if (marks &gt;= 70) {
+System.out.println(&quot;Grade B&quot;);
+} else if (marks &gt;= 60) {
+System.out.println(&quot;Grade C&quot;);
+} else if (marks &gt;= 40) {
+System.out.println(&quot;Grade D&quot;);
+} else {
+System.out.println(&quot;Fail&quot;);
+}
+}
+}
+
+Output:
+Grade A
+Program 5: switch Statement
+
+class SwitchDemo {
+public static void main(String[] args) {
+int day = 3;
+
+switch (day) {
+case 1:
+System.out.println(&quot;Monday&quot;);
+break;
+case 2:
+System.out.println(&quot;Tuesday&quot;);
+break;
+case 3:
+System.out.println(&quot;Wednesday&quot;);
+break;
+case 4:
+System.out.println(&quot;Thursday&quot;);
+break;
+case 5:
+System.out.println(&quot;Friday&quot;);
+break;
+default:
+System.out.println(&quot;Invalid Day&quot;);
+}
+}
+}
+Output:
+Wednesday
+
+c. Looping Constructs
+Program 1: for Loop
+
+class ForLoop {
+public static void main(String[] args) {
+for (int i = 1; i &lt;= 5; i++) {
+System.out.println(i);
+}
+}
+}
+Output:
+1
+2
+3
+4
+5
+Program 2: while Loop
+
+class WhileLoop {
+public static void main(String[] args) {
+int i = 1;
+
+while (i &lt;= 5) {
+System.out.println(i);
+i++;
+}
+}
+}
+Output:
+1
+2
+
+3
+4
+5
+Program 3: do-while Loop
+
+class DoWhileLoop {
+public static void main(String[] args) {
+int i = 1;
+
+do {
+System.out.println(i);
+i++;
+} while (i &lt;= 5);
+}
+}
+Output:
+1
+2
+3
+4
+5
+Program 4: Nested for Loop
+
+class NestedForLoop {
+public static void main(String[] args) {
+for (int i = 1; i &lt;= 3; i++) {
+for (int j = 1; j &lt;= 3; j++) {
+System.out.print(&quot;* &quot;);
+}
+System.out.println();
+}
+
+}
+}
+Output:
+* * *
+* * *
+* * *
